@@ -1,16 +1,22 @@
-## Hi there 👋
+## Hi! I'm Mohammad Khan 👋
 
-<!--
-**mohammadikhan/mohammadikhan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### About Me
+I am a **Computer Science** graduate from **Carleton University** who is passionate about **software engineering**, **cloud computing**, and **AI**. I am actively pursuing Full-Stack, DevOps and AI roles and am excited about solving scalable problems.
 
-Here are some ideas to get you started:
+### Skills
+- **Programming**: Python, Java, C, C++, JavaScript, HTML/CSS, TailwindCSS, Node.js, React, Express.js, Spring Boot
+- **DevOps**: CI/CD, IaC, Automation  
+- **Platforms and Tools**: OpenStack, Git, Linux, Kubernetes, AWS, REST API, Docker, CI/CD (GitHub Actions), Hugging Face
+- **Databases**: MongoDB, MySQL, PostgreSQL, NoSQL
+- **Cloud & Infrastructure**: AWS, Terraform  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Certifications  
+- ✅ **2× AWS Certified** (AWS Certified Cloud Practitioner, AWS Certified Developer - Associate 
+- ✅ **HashiCorp Certified: Terraform Associate**
+- ✅ **Linux Essentials**
+- **KCNA** (Kubernetes Cloud Native - Associate)
+
+### 📫 Let’s Connect
+Feel free to reach out to me to connect!
+- LinkedIn: [Mohammad Khan](https://ca.linkedin.com/in/mohammad-khan-888a691b8) :contentReference[oaicite:3]{index=3}  
+- E-Mail: mohammadikhan821@gmail.com
